@@ -62,7 +62,7 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Select Nexus 6 and click Next
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/18.png)
 * Click Download link next to Nougat 7.1.1
-* Once Download is completed, select Nougat and Click Next
+* Once Download is completed, select Nougat, Click Next and Finish
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/14.png)
 * Click on Play Button to launch the Emulator
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
