@@ -31,8 +31,8 @@ If the version is less than 1.8 or the command is not recognized you need to ins
 
 **Install Node**
 * Open a terminal and run `brew install node`
-* Test install by running `npm --version`. Verify version 5.6.X or greater is returned.
-* Test Node is installed by running $ node -v. Verify version 9.3.X or greater is returned.
+* Test install by running `npm --version`. Verify version 5.X.X or greater is returned.
+* Test Node is installed by running $ node -v. Verify version 8.X.X or greater is returned.
 
 **Install Android Studio**
 * Click [here](https://developer.android.com/studio/index.html#mac-bundle) to download.
