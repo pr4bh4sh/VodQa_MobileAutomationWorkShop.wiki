@@ -46,7 +46,7 @@ Select "I do not have a previous version of studio or I do not want to import my
 * Click on Finish button.
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/5.png)
 Make note of the SDK Folder path, will help in setting to ANDROID_HOME into environment variables later.
-* Select Start a new Android Studio Project.
+* Select Start a new Android Studio Project. Continue with default selections and Click on Finish
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/6.png)
 * Click on Install missing platform(s) and sync project
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/8.png)
