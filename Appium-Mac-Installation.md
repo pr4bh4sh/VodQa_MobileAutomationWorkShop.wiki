@@ -50,6 +50,8 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/6.png)
 * Click on Install missing platform(s) and sync project
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/8.png)
+* Click on Install Build Tools 26.X.X and Sync project
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/17.png)
 * Click Accept
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/9.png)
 * Wait for Download to complete and then click on Finish
