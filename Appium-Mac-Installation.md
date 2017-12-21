@@ -59,6 +59,8 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Click AVD Manager from Tools | Android | AVD Manager 
 * Click Create Virtual Device
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/13.png)
+* Select Nexus 6 and click Next
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/18.png)
 * Click Download link next to Nougat 7.1.1
 * Once Download is completed, select Nougat and Click Next
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/14.png)
