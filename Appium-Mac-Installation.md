@@ -34,3 +34,20 @@ If the version is less than 1.8 or the command is not recognized you need to ins
 * Test install by running `npm --version`. Verify version 5.6.X or greater is returned.
 * Test Node is installed by running $ node -v. Verify version 9.3.X or greater is returned.
 
+**Install Android Studio**
+* Click [here](https://developer.android.com/studio/index.html#mac-bundle) to download.
+* Drag and drop the Android Studio icon over to Applications folder. Close the install dialog.
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/2.png)
+* Open Finder and goto Applications folder. Double click Android Studio.
+Select "I do not have a previous version of studio or I do not want to import my settings" and click OK button.
+* Click Next.
+* Select Standard Installation and click the Next button.
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/4.png)
+* Click on Finish button.
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/5.png)
+Make note of the SDK Folder path, will help in setting to ANDROID_HOME into environment variables later.
+* Select Start a new Android Studio Project.
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/6.png)
+* Click on Install missing platform(s) and sync project
+![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/8.png)
+
