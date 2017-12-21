@@ -15,8 +15,22 @@
 
 * Open a terminal and run `brew install carthage` This is need for iOS automation.
 
-**JAVA Installation
+**JAVA Installation**
 
 * Open a terminal and check java version: `java -version` 
 If the version is less than 1.8 or the command is not recognized you need to install java.
+
+* Download jdk-8u151-macosx-x64.dmg [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+![screenshots](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/java1.png)
+
+* Open Downloads folder and double click the DMG file.
+* Double click the JDK 8 install icon.
+* Click the Continue button.
+* Click the Install button.
+
+**Install Node**
+* Open a terminal and run `brew install node`
+* Test install by running `npm --version`. Verify version 5.6.X or greater is returned.
+* Test Node is installed by running $ node -v. Verify version 9.3.X or greater is returned.
 
