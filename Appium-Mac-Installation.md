@@ -64,3 +64,13 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Click on Play Button to launch the Emulator
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
 
+**Add Environment Variables**
+
+* Determine which shell you use. Open a terminal and run $ echo $SHELL.
+* Based on your shell, you need to edit your profile. e.g. $ vi ~/.bash_profile or ~/.profile or ~/.zshrc.
+* Add the following variables.
+* export ANDROID_HOME=/Users/YourUser/Library/Android/sdk
+* export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
+* Add the Android sdk paths to your existing PATH=$PATH variable. e.g. :/Users/YourUser/Library/Android/sdk/tools:/Users/YourUser/Library/Android/sdk/platform-tools:/Users/YourUser/Library/Android/sdk/build-tools:
+* Save profile. Press shift + : type wq! and press enter.
+* Force close/quit all your terminal windows and open a new one.
