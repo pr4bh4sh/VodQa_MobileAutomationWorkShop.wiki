@@ -57,7 +57,6 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Wait for Download to complete and then click on Finish
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/10.png)
 * Click AVD Manager from Tools | Android | AVD Manager 
-![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/11.png)
 * Click Create Virtual Device
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/13.png)
 * Click Download link next to Nougat 7.1.1
