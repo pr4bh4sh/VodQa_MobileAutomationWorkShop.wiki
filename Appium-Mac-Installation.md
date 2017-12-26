@@ -67,6 +67,18 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Click on Play Button to launch the Emulator
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
 
+## Appium Installation
+* Open command prompt or terminal and type `npm install -g appium@beta` to install appium globally.
+* Wait for installation to be completed successfully
+* Check whether Appium is installed properly from command prompt through `appium --version` command.
+
+## Health Check:
+* Install Appium Doctor through terminal like `npm install -g appium-doctor`
+* Once installation is successful, run `appium-doctor --android` to check health of android appium setup. If everything is **GREEN** then we are good to start.
+
+## Install Appium Desktop:
+* Download and Install Appium Desktop from [here](https://github.com/appium/appium-desktop/releases)
+
 **Add Environment Variables**
 
 * Determine which shell you use. Open a terminal and run `$ echo $SHELL`.
