@@ -37,8 +37,63 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 ## Android Studio & SDK Installation 
 * Download Android Studio for windows from [here](https://developer.android.com/studio/index.html)
 * Proceed Next and install android studio
-* Open Android studio and create a new project with all default settings.
-* 
+* Open Android studio and create a new project like below,
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_1.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_2.png)
+* Select Marshmallow from dropdown below
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_3.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_4.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_5.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_6.png)
+
+* Once Project window is auto launched, click on `Install missing platform and sync Project` options from message as shown below:
+
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_7.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_8.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_9.png)
+
+* Wait until gradle sync to be successful.
+* Download and Install HAXM for windows from [here](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager-end-user-license-agreement) 
+* Then Switch to Android Studio again and then Select `AVD Manager` icon in tool bar as shown in below image:
+
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_10.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_11.png)
+
+* Select `Nexus 6` option and proceed next as shown below:
+
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_12.png)
+
+* Select `Nougat (Download)` and click `Download` option next to Nougat as shown below:
+
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_13.png)
+
+* Wait until Nougat is downloaded and click `Next`
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_14.png)
+
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_15.png)
+
+* Start Android Emulator as shown below:
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_16.png)
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_17.png)
+
+### Configure Android Environment Variables:
+**(DONT DELETE ANY EXISTING PATHS WHILE SETTING BELOW)**
+* Copy the SDK path from Android Studio as shown below: File -> Project Structure
+![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_18.png)
+* Goto Configure environment variables: System Properties -> Environment Variables -> System Variables -> New -> `ANDROID_HOME` and Value as `C:Users\YourUser\AppData\Local\Android\SDK (path where SDK is installed)`
+* Add the Android sdk paths into your existing `PATH` variable value as `%ANDROID_HOME%\tools%;%ANDROID_HOME%\platform-tools%;%ANDROID_HOME%\build-tools%`
+
+## Health Check:
+* Install Appium Doctor through terminal like `npm install -g appium-doctor`
+* Once installation is successful, run `appium-doctor --android` to check health of android appium setup. If everything is **GREEN** then we are good to start.
+
+## Install Appium Desktop:
+* Download and Install Appium Desktop from [here](https://github.com/appium/appium-desktop/releases)
+
+
+
+
+
 
 
 
