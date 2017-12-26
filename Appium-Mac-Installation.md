@@ -69,8 +69,8 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 
 **Add Environment Variables**
 
-* Determine which shell you use. Open a terminal and run $ echo $SHELL.
-* Based on your shell, you need to edit your profile. e.g. $ vi ~/.bash_profile or ~/.profile or ~/.zshrc.
+* Determine which shell you use. Open a terminal and run `$ echo $SHELL`.
+* Based on your shell, you need to edit your profile. e.g. `$ vi ~/.bash_profile or ~/.profile or ~/.zshrc`.
 * Add the following variables.
 * export ANDROID_HOME=/Users/YourUser/Library/Android/sdk
 * export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
