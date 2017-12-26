@@ -8,7 +8,7 @@
 `$ v8.9.3`
 
 ## Python Installation
-* Download **Python Installer** (i.e) `**Windows x86-64 executable installer**` from [here](https://www.python.org/downloads/windows/)
+* Download **Python Installer** (i.e) `Windows x86-64 executable installer` from [here](https://www.python.org/downloads/windows/)
 * On Python Installation window, check `Add Python 3.6 to PATH` option in footer.
 * On same window, select `Install Now` option. (Note: Make a note of the path where it is getting installed. e.g it will be something like this `C:\Users\YourUser\AppData\Local\Programs\Python\Python36`)
 * Wait for the installation to complete.
@@ -34,6 +34,11 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 * Wait for installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
+## Android Studio & SDK Installation 
+* Download Android Studio for windows from [here](https://developer.android.com/studio/index.html)
+* Proceed Next and install android studio
+* Open Android studio and create a new project with all default settings.
+* 
 
 
 
