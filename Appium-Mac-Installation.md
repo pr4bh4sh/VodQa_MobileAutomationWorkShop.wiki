@@ -89,3 +89,6 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 * Add the Android sdk paths to your existing PATH=$PATH variable. e.g. :/Users/YourUser/Library/Android/sdk/tools:/Users/YourUser/Library/Android/sdk/platform-tools:/Users/YourUser/Library/Android/sdk/build-tools:
 * Save profile. Press shift + : type wq! and press enter.
 * Force close/quit all your terminal windows and open a new one.
+
+## Recommended IDE
+* Please install Community Edition of `Intellij IDEA` from [here](https://www.jetbrains.com/idea/download/#section=mac)
