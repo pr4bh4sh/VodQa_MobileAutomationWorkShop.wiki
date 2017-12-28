@@ -90,12 +90,5 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 ## Install Appium Desktop:
 * Download and Install Appium Desktop from [here](https://github.com/appium/appium-desktop/releases)
 
-
-
-
-
-
-
-
-
-
+## Recommended IDE
+* Please install Community Edition of `Intellij IDEA` from [here](https://www.jetbrains.com/idea/download/#section=windows)
